@@ -1,0 +1,6 @@
+{
+  "name": "Vân Du Atelier",
+  "description": "Cổng dịch vụ du lịch trong nước và quốc tế, đặt vé máy bay, khách sạn, tính phí bảo hiểm du lịch và cẩm nang kinh nghiệm biên tập.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
